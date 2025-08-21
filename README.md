@@ -164,7 +164,7 @@ config = {
 
 Apache License 2.0 - see [LICENSE](LICENSE) file for details.
 
-Copyright 2023 Semantic Compression Project Contributors
+Copyright 2025 Mateus Yonathan https://www.linkedin.com/in/siyoyo/
 
 All contributions to this project must be properly attributed to the original authors.
 Any use of this software must include attribution to the original authors as specified
