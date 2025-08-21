@@ -127,12 +127,6 @@ config = {
     'output_dir': 'results'      # Output directory
 }
 ```
-
-### **Hardware Requirements**
-- **RAM:** 64GB+ recommended
-- **CPU:** Multi-core for batch processing
-- **GPU:** RTX4090+ (optional, for GPU indices)
-
 ## 🔧 **Troubleshooting**
 
 ### **Common Issues:**
